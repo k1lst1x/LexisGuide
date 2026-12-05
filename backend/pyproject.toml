@@ -29,7 +29,7 @@ dev = [
   "eth-tester[py-evm]>=0.12.0b1,<0.14",
   # An in-memory DynamoDB, so storage tests run real conditions and transactions.
   "moto[dynamodb]>=5.1,<6",
-  "httpx>=0.28,<0.29",
+  "httpx>=0.28,<0.30",
   "pytest>=8.3,<10.0",
   "ruff>=0.14,<0.17",
 ]
